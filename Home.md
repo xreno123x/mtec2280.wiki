@@ -2,6 +2,6 @@
 
 # I got something for you
 
-[google](www.google.com)
+[google](https://google.com)
 
 
