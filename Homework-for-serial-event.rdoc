@@ -1,12 +1,15 @@
 
 
 // pins for the LEDs:
+
 const int ledPinR = 3;
 const int ledPinG= 4;
 const int ledPinY= 5;
 
 int seq1 = 0;
+
 int seq2 = 0;
+
 int seq3 = 0;
 
 
