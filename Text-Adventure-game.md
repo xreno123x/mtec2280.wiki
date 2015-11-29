@@ -7,3 +7,14 @@ Circuit Diagram
 ![](https://36.media.tumblr.com/16a2870e3bd78af631cca9e3f7964b4d/tumblr_nyl2qehGpi1v0swdso1_540.png)
 
 
+The inputs for this project was the buttons and the keyboards; and the output would have to be the LCD screen and the serial port from the arduino 
+
+[LCD code](http://xreno123xme.tumblr.com/private/134200008986/tumblr_nyl3dim2oE1v0swds)
+
+
+Serial code
+
+
+
+
+
