@@ -1,0 +1,9 @@
+Basic Story
+The basic story of the hero adventure game is a wanna be hero who is sailing through the ocean and finds a strange island and this wanna be hero decided to go to this strange island. On this strange island, there is a cave, and in this cave there is a dangerous path where the hero could find some treasure or find him/herself in some real trouble. The purpose in this game is to see how long the wanna be hero can survive in the game without dying. There are multiple scenarios where the character goes through different paths and events, and each path leads to four or five different places like the jungle, Ice Mountain, lava volcano, and the ocean (again).
+
+Circuit Diagram
+
+
+![](https://36.media.tumblr.com/16a2870e3bd78af631cca9e3f7964b4d/tumblr_nyl2qehGpi1v0swdso1_540.png)
+
+
