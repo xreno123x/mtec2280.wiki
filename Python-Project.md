@@ -11,8 +11,7 @@ Breadboard
 wires
 
 Circuit diagram 
-
-http://xreno123xme.tumblr.com/image/135515839086
+![](https://cdn.sparkfun.com/assets/learn_tutorials/3/1/0/Arduino_circuit_11_01.png)
 
 Here the music  for music box
 
