@@ -12,7 +12,7 @@ The inputs for this project was the buttons and the keyboards; and the output wo
 [LCD code](http://xreno123xme.tumblr.com/private/134200008986/tumblr_nyl3dim2oE1v0swds)
 
 
-Serial code
+[Serial code](https://github.com/xreno123x/mtec2280/blob/master/serial%20code)
 
 
 
