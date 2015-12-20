@@ -1,6 +1,6 @@
 **Basic Story**
 
-The basic story of the hero adventure game is a wanna be hero who is sailing through the ocean and finds a strange island and this wanna be hero decided to go to this strange island. On this strange island, there is a cave, and in this cave there is a dangerous path where the hero could find some treasure or find him/herself in some real trouble. The purpose in this game is to see how long the wanna be hero can survive in the game without dying. There are multiple scenarios where the character goes through different paths and events, and each path leads to four or five different places like the jungle, Ice Mountain, lava volcano, and the ocean (again).
+The basic story of the hero adventure game is a wanna be hero who is sailing through the ocean and finds a strange island and this wanna be hero decided to go to this strange island. On this strange island, there is a cave, and in this cave there is a dangerous path where the hero could find some treasure or find him/herself in some real trouble. The purpose in this game is to see how long the wanna be hero can survive in the game without dying. There are multiple scenarios where the character goes through different paths and events, and each path leads to four or five different places like the jungle, Ice Mountain, lava volcano, and the ocean (again). For more further details [click here](https://github.com/Tonylil/MTEC-2280/wiki/Hero-Advanture-Project-Series)
 
 
 **Arduino Parts Used:**
