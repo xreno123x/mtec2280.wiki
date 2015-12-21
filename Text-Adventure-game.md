@@ -9,8 +9,7 @@ Arduino Redboard
 2x Buttons (Making choices)
 
 1x LCD Screen (Display Text)
-
-1x Potentiometer (To control the backlight of LCD)
+(optional)  
 
 
 **Circuit Diagram**
