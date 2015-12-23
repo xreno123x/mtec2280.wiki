@@ -34,7 +34,7 @@ In a music sheet, there will be four white space and five lines that you will se
 
 [Reading the tempo](https://36.media.tumblr.com/ed45a32c49a429e1f393e565e515235d/tumblr_nzmb4lrPxG1v0swdso2_1280.png)
 
-Now for the tempo, just look at the picture above. To use the tempo just picture like this if I see 1/8 note on c4 then I would put 8 for that tempo for c4, I would only take the denominator. The numerator has to be one, say that we have tempo that 3/16, we need the three to be one son we  divide 16/3 to get 1/ 5.3 and we use 5.3 as the tempo for 3/16.
+Now for the tempo, just look at the picture above. To use the tempo just picture like this if I see 1/8 note on c4 then I would put 8 for that tempo for c4, I would only take the denominator. The numerator has to be one, say that we have tempo that 3/16, we need the three to be one , so we  divide 16/3 to get 1/ 5.3 and we use 5.3 as the tempo for 3/16.
 
 
 **Python code**
