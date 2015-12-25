@@ -29,6 +29,8 @@ Also, get the pitch for each of the code. [pitch](https://github.com/xreno123x/m
 
 [Guile theme](http://peterbekos.com/sheetmusic/Guile's%20Theme.pdf)
 
+[Lavender town music sheet](https://musescore.com/thenewmaestro/scores/50012)
+
 
 **Tips**
 
